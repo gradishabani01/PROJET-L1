@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Publier — ShowKin</title>
+<link rel="stylesheet" href="../css/base.css">
+</head>
+<body>
+<header class="site-header">
+<a class="brand" href="../index.html">Show<span>Kin</span>
+</a>
+<nav>
+<a href="catalogue.html">Catalogue</a>
+<a href="profil.html">Mon profil</a>
+</nav>
+</header>
+<main class="container">
+<div class="form-card">
+<h1 class="page-title">Publier du matériel</h1>
+<p class="subtitle">Les informations seront visibles dans le catalogue public.</p>
+<form>
+<label class="field">Nom du matériel<input name="name" required>
+</label>
+<label class="field">Catégorie<select name="category" required>
+<option>Mobilier</option>
+<option>Sonorisation</option>
+<option>Éclairage</option>
+<option>Décoration</option>
+<option>Autre</option>
+</select>
+</label>
+<label class="field">Quantité disponible<input type="number" name="quantity" min="1" required>
+</label>
+<label class="field">Description<textarea name="description" required>
+</textarea>
+</label>
+<label class="field">Prix (facultatif, CDF)<input type="number" min="0" name="price">
+</label>
+<label class="field">Numéro de téléphone<input name="phone" placeholder="+243 81 000 0000" required>
+</label>
+<label class="field">Adresse<input name="address" placeholder="Kinshasa, Gombe" required>
+</label>
+<label class="field">URL de la photo (facultatif)<input type="url" name="image" placeholder="https://...">
+</label>
+<button class="button">Publier</button>
+</form>
+</div>
+</main>
+<script type="module" src="../js/publish.js">
+</script>
+</body>
+</html>

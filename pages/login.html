@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Connexion — ShowKin</title>
+<link rel="stylesheet" href="../css/base.css">
+</head>
+<body>
+<header class="site-header">
+<a class="brand" href="../index.html">Show<span>Kin</span>
+</a>
+<nav>
+<a href="catalogue.html">Catalogue</a>
+<a href="register.html">Créer un compte</a>
+</nav>
+</header>
+<main class="container">
+<div class="form-card">
+<h1 class="page-title">Connexion</h1>
+<p class="subtitle">Accédez à votre espace personnel.</p>
+<p id="message" class="notice hidden">
+</p>
+<form id="login-form">
+<label class="field">E-mail<input type="email" name="email" required>
+</label>
+<label class="field">Mot de passe<input type="password" name="password" required>
+</label>
+<button class="button">Se connecter</button>
+</form>
+<p class="muted">Pas encore de compte ? <a href="register.html">Inscrivez-vous</a>.</p>
+</div>
+</main>
+<script type="module" src="../js/auth.js">
+</script>
+</body>
+</html>

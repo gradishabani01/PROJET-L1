@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Réserver — ShowKin</title>
+<link rel="stylesheet" href="../css/base.css">
+</head>
+<body>
+<header class="site-header">
+<a class="brand" href="../index.html">Show<span>Kin</span>
+</a>
+<nav>
+<a href="catalogue.html">Catalogue</a>
+<a href="profil.html">Mon profil</a>
+</nav>
+</header>
+<main class="container">
+<div id="reservation" class="form-card">
+<h1 class="page-title">Réserver</h1>
+<p class="subtitle">
+<b id="item-name">
+</b> — <span id="available">
+</span> unité(s) disponible(s).</p>
+<form>
+<label class="field">Date de livraison<input type="date" name="deliveryDate" required>
+</label>
+<label class="field">Quantité souhaitée<input type="number" name="quantity" min="1" required>
+</label>
+<p class="muted">La livraison doit être prévue dans les 7 prochains jours.</p>
+<button class="button">Confirmer la réservation</button>
+</form>
+</div>
+</main>
+<script type="module" src="../js/reservation.js">
+</script>
+</body>
+</html>

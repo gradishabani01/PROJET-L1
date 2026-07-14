@@ -1,0 +1,126 @@
+:root{
+--ink:#f5f1e8;
+--muted:#b4b9bf;
+--brand:#f2a900;
+--cream:#07090d;
+--surface:#11151c;
+--surface-2:#191f29;
+--line:#2a313c;
+--ok:#55c98b;
+--danger:#ff7474}
+*{
+box-sizing:border-box}
+body{
+margin:0;
+min-height:100vh;
+background:var(--cream);
+color:var(--ink);
+font:16px/1.5 Arial,sans-serif}
+a{
+color:inherit;
+text-decoration:none}
+.site-header{
+min-height:76px;
+padding:0 7%;
+display:flex;
+align-items:center;
+justify-content:space-between;
+background:#0b0e13;
+border-bottom:1px solid var(--line)}
+.brand{
+font-size:26px;
+font-weight:900;
+letter-spacing:-1px;
+text-transform:uppercase}
+.brand span{
+color:var(--brand)}
+nav{
+display:flex;
+gap:22px;
+align-items:center}
+nav a:not(.button):hover{
+color:var(--brand)}
+.button{
+display:inline-block;
+border:0;
+border-radius:7px;
+background:var(--brand);
+color:#111;
+padding:11px 18px;
+font-weight:800;
+cursor:pointer}
+.button:hover{
+filter:brightness(1.1)}
+.button.small{
+padding:8px 13px}
+.button.ghost{
+background:transparent;
+color:var(--brand);
+border:1px solid var(--brand)}
+.container{
+width:min(1100px,86%);
+margin:42px auto}
+.page-title{
+font-size:34px;
+margin:0 0 8px}
+.subtitle{
+color:var(--muted);
+margin-top:0}
+.notice{
+padding:12px 15px;
+border-radius:6px;
+margin:15px 0;
+background:#422419;
+color:#ffb798}
+.notice.success{
+background:#123b2b;
+color:#9df0bf}
+.hidden{
+display:none!important}
+.form-card{
+width:min(560px,100%);
+background:var(--surface);
+border:1px solid var(--line);
+border-radius:10px;
+padding:28px;
+box-shadow:0 14px 34px #0008}
+.field{
+display:grid;
+gap:6px;
+margin-bottom:16px}
+.field input,.field textarea,.field select{
+border:1px solid #39414e;
+border-radius:6px;
+padding:11px;
+font:inherit;
+background:#0c1016;
+color:var(--ink)}
+.field textarea{
+min-height:100px;
+resize:vertical}
+.form-actions{
+display:flex;
+gap:10px;
+align-items:center;
+margin-top:22px}
+.muted{
+color:var(--muted)}
+.site-footer{
+text-align:center;
+color:var(--muted);
+padding:28px}
+@media(max-width:650px){
+.site-header{
+padding:14px 7%;
+align-items:flex-start;
+gap:12px}
+.site-header nav{
+gap:10px;
+flex-wrap:wrap;
+justify-content:flex-end;
+font-size:14px}
+.container{
+width:90%;
+margin:28px auto}
+}
+

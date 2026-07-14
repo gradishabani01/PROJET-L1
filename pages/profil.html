@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Profil — ShowKin</title>
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/profile.css">
+</head>
+<body>
+<header class="site-header">
+<a class="brand" href="catalogue.html">Show<span>Kin</span>
+</a>
+<nav>
+<a href="catalogue.html">Catalogue</a>
+<a href="profil.html">Mon profil</a>
+</nav>
+</header>
+<main class="container">
+<h1 class="page-title">Mon dépôt</h1>
+<p class="subtitle">Vos informations, vos matériels publiés et vos réservations.</p>
+<div class="profile-grid">
+<aside class="side-menu">
+<a href="catalogue.html">← Retour au catalogue</a>
+<a href="publier.html">+ Publier un matériel</a>
+</aside>
+<div class="list">
+<section class="profile-section">
+<h2>Informations du dépôt</h2>
+<p>
+<b>Nom :</b>
+<span id="user-name">
+</span>
+<br>
+<b>E-mail :</b>
+<span id="user-email">
+</span>
+<br>
+<b>Téléphone :</b>
+<span id="user-phone">
+</span>
+</p>
+<button id="edit-toggle" class="button small" type="button">Modifier les informations</button>
+<form id="edit-form" class="inline-form hidden">
+<label class="field">Nom complet<input name="name" required>
+</label>
+<label class="field">Téléphone<input name="phone" required>
+</label>
+<div class="wide">
+<button class="button">Enregistrer</button>
+</div>
+</form>
+</section>
+<section class="profile-section">
+<h2>Matériels publiés</h2>
+<div id="published-list" class="list">
+</div>
+</section>
+<section class="profile-section">
+<h2>Matériels réservés</h2>
+<div id="reserved-list" class="list">
+</div>
+</section>
+</div>
+</div>
+</main>
+<script type="module" src="../js/profile.js">
+</script>
+</body>
+</html>

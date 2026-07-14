@@ -1,0 +1,50 @@
+.profile-grid{
+display:grid;
+grid-template-columns:240px 1fr;
+gap:28px}
+.side-menu,.profile-section{
+background:var(--surface);
+border:1px solid var(--line);
+border-radius:9px}
+.side-menu{
+padding:12px;
+height:max-content}
+.side-menu a{
+display:block;
+padding:10px;
+border-radius:5px}
+.side-menu a:hover{
+background:#252c36;
+color:var(--brand)}
+.profile-section{
+padding:25px}
+.profile-section h2{
+margin-top:0}
+.list{
+display:grid;
+gap:12px}
+.list-item{
+background:var(--surface-2);
+border:1px solid var(--line);
+padding:14px;
+border-radius:7px}
+.list-item h3{
+margin:0 0 5px;
+font-size:18px}
+.status{
+font-size:13px;
+font-weight:bold;
+color:var(--brand)}
+.inline-form{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:14px}
+.inline-form .wide{
+grid-column:1/-1}
+@media(max-width:720px){
+.profile-grid{
+grid-template-columns:1fr}
+.inline-form{
+grid-template-columns:1fr}
+}
+

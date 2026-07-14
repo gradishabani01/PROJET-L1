@@ -1,0 +1,44 @@
+.catalog-grid{
+display:grid;
+grid-template-columns:repeat(auto-fill,minmax(245px,1fr));
+gap:22px}
+.item-card{
+background:var(--surface);
+border:1px solid var(--line);
+border-radius:10px;
+overflow:hidden;
+display:flex;
+flex-direction:column;
+box-shadow:0 8px 20px #0004}
+.item-card img{
+height:160px;
+width:100%;
+object-fit:cover;
+background:#222}
+.item-card .content{
+padding:16px;
+display:grid;
+gap:8px;
+flex:1}
+.item-card h2{
+font-size:19px;
+line-height:1.2;
+margin:0}
+.meta{
+font-size:14px;
+color:var(--muted)}
+.availability{
+font-size:14px;
+font-weight:bold;
+color:var(--ok)}
+.availability.no{
+color:var(--danger)}
+.item-card .button{
+align-self:start;
+margin-top:4px}
+.button:disabled{
+background:#4a5059;
+color:#c2c7ce;
+cursor:not-allowed;
+filter:none}
+
